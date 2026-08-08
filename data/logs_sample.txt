@@ -1,0 +1,332 @@
+2025-10-01T08:00:00Z INFO  [order-service] request_id=req-0000 method=GET path=/api/payments status=200 latency_ms=78
+2025-10-01T08:00:01Z INFO  [inventory-service] request_id=req-0001 method=POST path=/api/orders status=200 latency_ms=196
+2025-10-01T08:00:02Z INFO  [order-service] request_id=req-0002 method=GET path=/api/users/status status=200 latency_ms=116
+2025-10-01T08:00:03Z INFO  [api-gateway] request_id=req-0003 method=GET path=/health status=200 latency_ms=63
+2025-10-01T08:00:04Z INFO  [inventory-service] request_id=req-0004 method=GET path=/api/users/status status=200 latency_ms=58
+2025-10-01T08:00:05Z INFO  [notification-service] request_id=req-0005 method=POST path=/api/cart status=200 latency_ms=158
+2025-10-01T08:00:06Z INFO  [search-service] request_id=req-0006 method=GET path=/api/reviews status=200 latency_ms=48
+2025-10-01T08:00:07Z INFO  [notification-service] request_id=req-0007 method=PUT path=/api/products status=200 latency_ms=47
+2025-10-01T08:00:08Z INFO  [inventory-service] request_id=req-0008 method=PUT path=/health status=200 latency_ms=31
+2025-10-01T08:00:09Z INFO  [notification-service] request_id=req-0009 method=GET path=/api/products status=200 latency_ms=96
+2025-10-01T08:00:10Z INFO  [search-service] request_id=req-0010 method=GET path=/api/payments status=200 latency_ms=125
+2025-10-01T08:00:11Z INFO  [order-service] request_id=req-0011 method=DELETE path=/health status=200 latency_ms=149
+2025-10-01T08:00:12Z INFO  [search-service] request_id=req-0012 method=PUT path=/api/users/status status=200 latency_ms=57
+2025-10-01T08:00:13Z INFO  [order-service] request_id=req-0013 method=GET path=/api/payments status=200 latency_ms=66
+2025-10-01T08:00:14Z INFO  [search-service] request_id=req-0014 method=GET path=/api/reviews status=200 latency_ms=67
+2025-10-01T08:00:15Z INFO  [order-service] request_id=req-0015 method=DELETE path=/api/products status=200 latency_ms=124
+2025-10-01T08:00:16Z INFO  [auth-service] request_id=req-0016 method=POST path=/api/products status=200 latency_ms=98
+2025-10-01T08:00:17Z INFO  [inventory-service] request_id=req-0017 method=PUT path=/api/payments status=200 latency_ms=182
+2025-10-01T08:00:18Z INFO  [order-service] request_id=req-0018 method=POST path=/api/users/status status=200 latency_ms=194
+2025-10-01T08:00:19Z INFO  [inventory-service] request_id=req-0019 method=POST path=/api/cart status=200 latency_ms=105
+2025-10-01T08:00:20Z INFO  [search-service] request_id=req-0020 method=POST path=/api/payments status=200 latency_ms=91
+2025-10-01T08:00:21Z INFO  [api-gateway] request_id=req-0021 method=POST path=/api/reviews status=200 latency_ms=16
+2025-10-01T08:00:22Z INFO  [auth-service] request_id=req-0022 method=DELETE path=/api/products status=200 latency_ms=24
+2025-10-01T08:00:23Z INFO  [inventory-service] request_id=req-0023 method=PUT path=/api/orders status=200 latency_ms=175
+2025-10-01T08:00:24Z INFO  [user-service] request_id=req-0024 method=DELETE path=/api/payments status=200 latency_ms=125
+2025-10-01T08:00:25Z INFO  [payment-service] request_id=req-0025 method=PUT path=/api/orders status=200 latency_ms=71
+2025-10-01T08:00:26Z INFO  [search-service] request_id=req-0026 method=DELETE path=/api/users/status status=200 latency_ms=110
+2025-10-01T08:00:27Z INFO  [auth-service] request_id=req-0027 method=POST path=/api/orders status=200 latency_ms=138
+2025-10-01T08:00:28Z INFO  [user-service] request_id=req-0028 method=GET path=/api/reviews status=200 latency_ms=20
+2025-10-01T08:00:29Z INFO  [order-service] request_id=req-0029 method=POST path=/api/payments status=200 latency_ms=48
+2025-10-01T08:00:30Z INFO  [notification-service] request_id=req-0030 method=GET path=/api/cart status=200 latency_ms=105
+2025-10-01T08:00:31Z INFO  [user-service] request_id=req-0031 method=PUT path=/api/users/status status=200 latency_ms=10
+2025-10-01T08:00:32Z INFO  [order-service] request_id=req-0032 method=PUT path=/api/reviews status=200 latency_ms=172
+2025-10-01T08:00:33Z INFO  [auth-service] request_id=req-0033 method=GET path=/api/products status=200 latency_ms=119
+2025-10-01T08:00:34Z INFO  [payment-service] request_id=req-0034 method=DELETE path=/health status=200 latency_ms=192
+2025-10-01T08:00:35Z INFO  [search-service] request_id=req-0035 method=POST path=/api/users/status status=200 latency_ms=35
+2025-10-01T08:00:36Z INFO  [search-service] request_id=req-0036 method=POST path=/api/orders status=200 latency_ms=103
+2025-10-01T08:00:37Z INFO  [payment-service] request_id=req-0037 method=GET path=/api/users/status status=200 latency_ms=90
+2025-10-01T08:00:38Z INFO  [user-service] request_id=req-0038 method=GET path=/health status=200 latency_ms=100
+2025-10-01T08:00:39Z INFO  [search-service] request_id=req-0039 method=POST path=/health status=200 latency_ms=69
+2025-10-01T08:00:40Z INFO  [order-service] request_id=req-0040 method=GET path=/api/payments status=200 latency_ms=132
+2025-10-01T08:00:41Z INFO  [order-service] request_id=req-0041 method=POST path=/api/orders status=200 latency_ms=176
+2025-10-01T08:00:42Z INFO  [user-service] request_id=req-0042 method=POST path=/api/products status=200 latency_ms=143
+2025-10-01T08:00:43Z INFO  [notification-service] request_id=req-0043 method=POST path=/api/users/status status=200 latency_ms=194
+2025-10-01T08:00:44Z INFO  [inventory-service] request_id=req-0044 method=PUT path=/api/cart status=200 latency_ms=179
+2025-10-01T08:00:45Z INFO  [auth-service] request_id=req-0045 method=DELETE path=/api/users/status status=200 latency_ms=123
+2025-10-01T08:00:46Z INFO  [order-service] request_id=req-0046 method=POST path=/api/orders status=200 latency_ms=24
+2025-10-01T08:00:47Z INFO  [auth-service] request_id=req-0047 method=GET path=/api/users/status status=200 latency_ms=149
+2025-10-01T08:00:48Z INFO  [inventory-service] request_id=req-0048 method=POST path=/health status=200 latency_ms=26
+2025-10-01T08:00:49Z INFO  [api-gateway] request_id=req-0049 method=POST path=/health status=200 latency_ms=16
+2025-10-01T08:00:50Z INFO  [auth-service] request_id=req-0050 method=GET path=/api/users/status status=200 latency_ms=68
+2025-10-01T08:00:51Z INFO  [search-service] request_id=req-0051 method=DELETE path=/api/orders status=200 latency_ms=146
+2025-10-01T08:00:52Z INFO  [payment-service] request_id=req-0052 method=DELETE path=/api/orders status=200 latency_ms=129
+2025-10-01T08:00:53Z INFO  [notification-service] request_id=req-0053 method=POST path=/health status=200 latency_ms=32
+2025-10-01T08:00:54Z INFO  [notification-service] request_id=req-0054 method=PUT path=/api/cart status=200 latency_ms=113
+2025-10-01T08:00:55Z INFO  [user-service] request_id=req-0055 method=GET path=/api/payments status=200 latency_ms=175
+2025-10-01T08:00:56Z INFO  [order-service] request_id=req-0056 method=GET path=/api/cart status=200 latency_ms=194
+2025-10-01T08:00:57Z INFO  [auth-service] request_id=req-0057 method=GET path=/api/orders status=200 latency_ms=57
+2025-10-01T08:00:58Z INFO  [inventory-service] request_id=req-0058 method=DELETE path=/api/orders status=200 latency_ms=116
+2025-10-01T08:00:59Z INFO  [payment-service] request_id=req-0059 method=PUT path=/api/cart status=200 latency_ms=71
+2025-10-01T08:01:00Z INFO  [order-service] request_id=req-0060 method=DELETE path=/api/reviews status=200 latency_ms=148
+2025-10-01T08:01:01Z INFO  [order-service] request_id=req-0061 method=GET path=/api/payments status=200 latency_ms=146
+2025-10-01T08:01:02Z INFO  [api-gateway] request_id=req-0062 method=GET path=/api/reviews status=200 latency_ms=68
+2025-10-01T08:01:03Z INFO  [payment-service] request_id=req-0063 method=DELETE path=/api/cart status=200 latency_ms=131
+2025-10-01T08:01:04Z INFO  [inventory-service] request_id=req-0064 method=DELETE path=/health status=200 latency_ms=50
+2025-10-01T08:01:05Z INFO  [notification-service] request_id=req-0065 method=GET path=/api/cart status=200 latency_ms=75
+2025-10-01T08:01:06Z INFO  [user-service] request_id=req-0066 method=PUT path=/api/cart status=200 latency_ms=186
+2025-10-01T08:01:07Z INFO  [user-service] request_id=req-0067 method=POST path=/api/orders status=200 latency_ms=83
+2025-10-01T08:01:08Z INFO  [inventory-service] request_id=req-0068 method=GET path=/api/users/status status=200 latency_ms=196
+2025-10-01T08:01:09Z INFO  [api-gateway] request_id=req-0069 method=PUT path=/health status=200 latency_ms=20
+2025-10-01T08:01:10Z INFO  [user-service] request_id=req-0070 method=POST path=/health status=200 latency_ms=138
+2025-10-01T08:01:11Z INFO  [order-service] request_id=req-0071 method=POST path=/health status=200 latency_ms=160
+2025-10-01T08:01:12Z INFO  [order-service] request_id=req-0072 method=POST path=/api/cart status=200 latency_ms=38
+2025-10-01T08:01:13Z INFO  [inventory-service] request_id=req-0073 method=GET path=/api/users/status status=200 latency_ms=28
+2025-10-01T08:01:14Z INFO  [notification-service] request_id=req-0074 method=PUT path=/api/products status=200 latency_ms=60
+2025-10-01T08:01:15Z INFO  [auth-service] request_id=req-0075 method=POST path=/api/products status=200 latency_ms=109
+2025-10-01T08:01:16Z INFO  [payment-service] request_id=req-0076 method=PUT path=/api/cart status=200 latency_ms=88
+2025-10-01T08:01:17Z INFO  [order-service] request_id=req-0077 method=GET path=/api/cart status=200 latency_ms=167
+2025-10-01T08:01:18Z INFO  [order-service] request_id=req-0078 method=GET path=/api/users/status status=200 latency_ms=62
+2025-10-01T08:01:19Z INFO  [search-service] request_id=req-0079 method=POST path=/api/products status=200 latency_ms=25
+2025-10-01T08:01:20Z INFO  [inventory-service] request_id=req-0080 method=PUT path=/api/products status=200 latency_ms=48
+2025-10-01T08:01:21Z INFO  [user-service] request_id=req-0081 method=PUT path=/api/users/status status=200 latency_ms=175
+2025-10-01T08:01:22Z INFO  [api-gateway] request_id=req-0082 method=PUT path=/api/payments status=200 latency_ms=34
+2025-10-01T08:01:23Z INFO  [payment-service] request_id=req-0083 method=PUT path=/health status=200 latency_ms=35
+2025-10-01T08:01:24Z INFO  [payment-service] request_id=req-0084 method=PUT path=/api/products status=200 latency_ms=162
+2025-10-01T08:01:25Z INFO  [inventory-service] request_id=req-0085 method=PUT path=/api/orders status=200 latency_ms=183
+2025-10-01T08:01:26Z INFO  [search-service] request_id=req-0086 method=DELETE path=/api/products status=200 latency_ms=21
+2025-10-01T08:01:27Z INFO  [order-service] request_id=req-0087 method=DELETE path=/api/reviews status=200 latency_ms=78
+2025-10-01T08:01:28Z INFO  [api-gateway] request_id=req-0088 method=GET path=/api/products status=200 latency_ms=41
+2025-10-01T08:01:29Z INFO  [search-service] request_id=req-0089 method=POST path=/api/payments status=200 latency_ms=121
+2025-10-01T08:01:30Z INFO  [notification-service] request_id=req-0090 method=GET path=/health status=200 latency_ms=27
+2025-10-01T08:01:31Z INFO  [payment-service] request_id=req-0091 method=GET path=/api/reviews status=200 latency_ms=102
+2025-10-01T08:01:32Z INFO  [payment-service] request_id=req-0092 method=DELETE path=/api/orders status=200 latency_ms=18
+2025-10-01T08:01:33Z INFO  [search-service] request_id=req-0093 method=PUT path=/api/reviews status=200 latency_ms=18
+2025-10-01T08:01:34Z INFO  [auth-service] request_id=req-0094 method=POST path=/api/payments status=200 latency_ms=71
+2025-10-01T08:01:35Z INFO  [order-service] request_id=req-0095 method=PUT path=/api/reviews status=200 latency_ms=151
+2025-10-01T08:01:36Z INFO  [notification-service] request_id=req-0096 method=POST path=/api/orders status=200 latency_ms=49
+2025-10-01T08:01:37Z INFO  [payment-service] request_id=req-0097 method=DELETE path=/health status=200 latency_ms=53
+2025-10-01T08:01:38Z INFO  [auth-service] request_id=req-0098 method=DELETE path=/api/reviews status=200 latency_ms=179
+2025-10-01T08:01:39Z INFO  [inventory-service] request_id=req-0099 method=PUT path=/api/orders status=200 latency_ms=187
+2025-10-01T08:01:40Z INFO  [order-service] request_id=req-0100 method=DELETE path=/api/reviews status=200 latency_ms=17
+2025-10-01T08:01:41Z INFO  [user-service] request_id=req-0101 method=POST path=/api/orders status=200 latency_ms=125
+2025-10-01T08:01:42Z INFO  [auth-service] request_id=req-0102 method=PUT path=/api/reviews status=200 latency_ms=66
+2025-10-01T08:01:43Z INFO  [inventory-service] request_id=req-0103 method=GET path=/api/payments status=200 latency_ms=57
+2025-10-01T08:01:44Z INFO  [notification-service] request_id=req-0104 method=PUT path=/api/products status=200 latency_ms=25
+2025-10-01T08:01:45Z INFO  [search-service] request_id=req-0105 method=PUT path=/api/payments status=200 latency_ms=138
+2025-10-01T08:01:46Z INFO  [notification-service] request_id=req-0106 method=PUT path=/health status=200 latency_ms=37
+2025-10-01T08:01:47Z INFO  [search-service] request_id=req-0107 method=POST path=/api/users/status status=200 latency_ms=75
+2025-10-01T08:01:48Z INFO  [api-gateway] request_id=req-0108 method=GET path=/api/users/status status=200 latency_ms=119
+2025-10-01T08:01:49Z INFO  [auth-service] request_id=req-0109 method=PUT path=/api/cart status=200 latency_ms=163
+2025-10-01T08:01:50Z INFO  [order-service] request_id=req-0110 method=DELETE path=/api/users/status status=200 latency_ms=56
+2025-10-01T08:01:51Z INFO  [search-service] request_id=req-0111 method=GET path=/api/payments status=200 latency_ms=119
+2025-10-01T08:01:52Z INFO  [api-gateway] request_id=req-0112 method=POST path=/api/products status=200 latency_ms=118
+2025-10-01T08:01:53Z INFO  [order-service] request_id=req-0113 method=PUT path=/api/users/status status=200 latency_ms=88
+2025-10-01T08:01:54Z INFO  [order-service] request_id=req-0114 method=PUT path=/api/users/status status=200 latency_ms=87
+2025-10-01T08:01:55Z INFO  [notification-service] request_id=req-0115 method=PUT path=/api/cart status=200 latency_ms=186
+2025-10-01T08:01:56Z INFO  [search-service] request_id=req-0116 method=POST path=/api/orders status=200 latency_ms=115
+2025-10-01T08:01:57Z INFO  [notification-service] request_id=req-0117 method=POST path=/api/users/status status=200 latency_ms=153
+2025-10-01T08:01:58Z INFO  [search-service] request_id=req-0118 method=DELETE path=/api/users/status status=200 latency_ms=8
+2025-10-01T08:01:59Z INFO  [search-service] request_id=req-0119 method=PUT path=/api/orders status=200 latency_ms=118
+2025-10-01T08:02:00Z INFO  [auth-service] request_id=req-0120 method=DELETE path=/api/cart status=200 latency_ms=121
+2025-10-01T08:02:01Z INFO  [inventory-service] request_id=req-0121 method=DELETE path=/api/reviews status=200 latency_ms=196
+2025-10-01T08:02:02Z INFO  [payment-service] request_id=req-0122 method=GET path=/api/products status=200 latency_ms=139
+2025-10-01T08:02:03Z INFO  [auth-service] request_id=req-0123 method=GET path=/api/reviews status=200 latency_ms=200
+2025-10-01T08:02:04Z INFO  [inventory-service] request_id=req-0124 method=PUT path=/api/orders status=200 latency_ms=58
+2025-10-01T08:02:05Z INFO  [payment-service] request_id=req-0125 method=GET path=/health status=200 latency_ms=70
+2025-10-01T08:02:06Z INFO  [user-service] request_id=req-0126 method=GET path=/api/cart status=200 latency_ms=114
+2025-10-01T08:02:07Z INFO  [inventory-service] request_id=req-0127 method=DELETE path=/api/cart status=200 latency_ms=110
+2025-10-01T08:02:08Z INFO  [inventory-service] request_id=req-0128 method=POST path=/api/payments status=200 latency_ms=184
+2025-10-01T08:02:09Z INFO  [api-gateway] request_id=req-0129 method=GET path=/api/reviews status=200 latency_ms=116
+2025-10-01T08:02:10Z INFO  [inventory-service] request_id=req-0130 method=POST path=/api/reviews status=200 latency_ms=186
+2025-10-01T08:02:11Z INFO  [user-service] request_id=req-0131 method=GET path=/api/users/status status=200 latency_ms=71
+2025-10-01T08:02:12Z INFO  [order-service] request_id=req-0132 method=DELETE path=/api/orders status=200 latency_ms=126
+2025-10-01T08:02:13Z INFO  [auth-service] request_id=req-0133 method=DELETE path=/api/users/status status=200 latency_ms=192
+2025-10-01T08:02:14Z INFO  [notification-service] request_id=req-0134 method=DELETE path=/api/orders status=200 latency_ms=198
+2025-10-01T08:02:15Z INFO  [user-service] request_id=req-0135 method=DELETE path=/api/products status=200 latency_ms=200
+2025-10-01T08:02:16Z INFO  [inventory-service] request_id=req-0136 method=PUT path=/api/reviews status=200 latency_ms=141
+2025-10-01T08:02:17Z INFO  [user-service] request_id=req-0137 method=POST path=/api/products status=200 latency_ms=120
+2025-10-01T08:02:18Z INFO  [order-service] request_id=req-0138 method=PUT path=/api/orders status=200 latency_ms=77
+2025-10-01T08:02:19Z INFO  [auth-service] request_id=req-0139 method=PUT path=/api/users/status status=200 latency_ms=28
+2025-10-01T08:02:20Z INFO  [payment-service] request_id=req-0140 method=POST path=/api/orders status=200 latency_ms=106
+2025-10-01T08:02:21Z INFO  [payment-service] request_id=req-0141 method=POST path=/health status=200 latency_ms=114
+2025-10-01T08:02:22Z INFO  [notification-service] request_id=req-0142 method=PUT path=/api/users/status status=200 latency_ms=127
+2025-10-01T08:02:23Z INFO  [notification-service] request_id=req-0143 method=GET path=/api/orders status=200 latency_ms=115
+2025-10-01T08:02:24Z INFO  [notification-service] request_id=req-0144 method=GET path=/api/reviews status=200 latency_ms=155
+2025-10-01T08:02:25Z INFO  [notification-service] request_id=req-0145 method=DELETE path=/health status=200 latency_ms=98
+2025-10-01T08:02:26Z INFO  [search-service] request_id=req-0146 method=DELETE path=/api/reviews status=200 latency_ms=115
+2025-10-01T08:02:27Z INFO  [inventory-service] request_id=req-0147 method=DELETE path=/api/orders status=200 latency_ms=77
+2025-10-01T08:02:28Z INFO  [notification-service] request_id=req-0148 method=DELETE path=/health status=200 latency_ms=107
+2025-10-01T08:02:29Z INFO  [auth-service] request_id=req-0149 method=DELETE path=/api/payments status=200 latency_ms=50
+2025-10-01T08:02:30Z INFO  [user-service] request_id=req-0150 method=POST path=/api/users/status status=200 latency_ms=144
+2025-10-01T08:02:31Z INFO  [api-gateway] request_id=req-0151 method=DELETE path=/api/users/status status=200 latency_ms=152
+2025-10-01T08:02:32Z INFO  [api-gateway] request_id=req-0152 method=GET path=/api/payments status=200 latency_ms=117
+2025-10-01T08:02:33Z INFO  [payment-service] request_id=req-0153 method=DELETE path=/api/orders status=200 latency_ms=20
+2025-10-01T08:02:34Z INFO  [search-service] request_id=req-0154 method=DELETE path=/api/products status=200 latency_ms=62
+2025-10-01T08:02:35Z INFO  [user-service] request_id=req-0155 method=PUT path=/api/products status=200 latency_ms=105
+2025-10-01T08:02:36Z INFO  [search-service] request_id=req-0156 method=DELETE path=/api/products status=200 latency_ms=28
+2025-10-01T08:02:37Z INFO  [user-service] request_id=req-0157 method=GET path=/api/payments status=200 latency_ms=146
+2025-10-01T08:02:38Z INFO  [api-gateway] request_id=req-0158 method=PUT path=/api/orders status=200 latency_ms=174
+2025-10-01T08:02:39Z INFO  [order-service] request_id=req-0159 method=GET path=/api/reviews status=200 latency_ms=15
+2025-10-01T08:02:40Z INFO  [inventory-service] request_id=req-0160 method=POST path=/api/reviews status=200 latency_ms=13
+2025-10-01T08:02:41Z INFO  [payment-service] request_id=req-0161 method=POST path=/api/orders status=200 latency_ms=129
+2025-10-01T08:02:42Z INFO  [order-service] request_id=req-0162 method=POST path=/api/cart status=200 latency_ms=187
+2025-10-01T08:02:43Z INFO  [search-service] request_id=req-0163 method=PUT path=/api/orders status=200 latency_ms=163
+2025-10-01T08:02:44Z INFO  [order-service] request_id=req-0164 method=POST path=/api/products status=200 latency_ms=35
+2025-10-01T08:02:45Z INFO  [api-gateway] request_id=req-0165 method=PUT path=/api/users/status status=200 latency_ms=181
+2025-10-01T08:02:46Z INFO  [notification-service] request_id=req-0166 method=DELETE path=/api/payments status=200 latency_ms=58
+2025-10-01T08:02:47Z INFO  [order-service] request_id=req-0167 method=POST path=/health status=200 latency_ms=186
+2025-10-01T08:02:48Z INFO  [search-service] request_id=req-0168 method=GET path=/api/reviews status=200 latency_ms=152
+2025-10-01T08:02:49Z INFO  [api-gateway] request_id=req-0169 method=PUT path=/api/users/status status=200 latency_ms=117
+2025-10-01T08:02:50Z INFO  [auth-service] request_id=req-0170 method=GET path=/api/users/status status=200 latency_ms=173
+2025-10-01T08:02:51Z INFO  [auth-service] request_id=req-0171 method=GET path=/api/reviews status=200 latency_ms=115
+2025-10-01T08:02:52Z INFO  [user-service] request_id=req-0172 method=GET path=/api/cart status=200 latency_ms=100
+2025-10-01T08:02:53Z INFO  [user-service] request_id=req-0173 method=POST path=/api/cart status=200 latency_ms=53
+2025-10-01T08:02:54Z INFO  [search-service] request_id=req-0174 method=DELETE path=/api/cart status=200 latency_ms=119
+2025-10-01T08:02:55Z INFO  [search-service] request_id=req-0175 method=PUT path=/api/reviews status=200 latency_ms=70
+2025-10-01T08:02:56Z INFO  [order-service] request_id=req-0176 method=PUT path=/api/cart status=200 latency_ms=70
+2025-10-01T08:02:57Z INFO  [user-service] request_id=req-0177 method=DELETE path=/api/products status=200 latency_ms=15
+2025-10-01T08:02:58Z INFO  [user-service] request_id=req-0178 method=PUT path=/api/orders status=200 latency_ms=132
+2025-10-01T08:02:59Z INFO  [inventory-service] request_id=req-0179 method=PUT path=/api/reviews status=200 latency_ms=74
+2025-10-01T08:03:00Z INFO  [auth-service] request_id=req-0180 method=PUT path=/api/users/status status=200 latency_ms=187
+2025-10-01T08:03:01Z INFO  [search-service] request_id=req-0181 method=GET path=/api/users/status status=200 latency_ms=56
+2025-10-01T08:03:02Z INFO  [order-service] request_id=req-0182 method=POST path=/api/payments status=200 latency_ms=112
+2025-10-01T08:03:03Z INFO  [user-service] request_id=req-0183 method=POST path=/api/payments status=200 latency_ms=129
+2025-10-01T08:03:04Z INFO  [user-service] request_id=req-0184 method=DELETE path=/api/reviews status=200 latency_ms=12
+2025-10-01T08:03:05Z INFO  [order-service] request_id=req-0185 method=PUT path=/api/orders status=200 latency_ms=111
+2025-10-01T08:03:06Z INFO  [inventory-service] request_id=req-0186 method=PUT path=/api/payments status=200 latency_ms=156
+2025-10-01T08:03:07Z INFO  [auth-service] request_id=req-0187 method=DELETE path=/api/users/status status=200 latency_ms=143
+2025-10-01T08:03:08Z INFO  [auth-service] request_id=req-0188 method=DELETE path=/api/payments status=200 latency_ms=148
+2025-10-01T08:03:09Z INFO  [auth-service] request_id=req-0189 method=PUT path=/api/payments status=200 latency_ms=124
+2025-10-01T08:03:10Z INFO  [search-service] request_id=req-0190 method=PUT path=/api/products status=200 latency_ms=67
+2025-10-01T08:03:11Z INFO  [order-service] request_id=req-0191 method=POST path=/api/products status=200 latency_ms=38
+2025-10-01T08:03:12Z INFO  [payment-service] request_id=req-0192 method=POST path=/api/orders status=200 latency_ms=197
+2025-10-01T08:03:13Z INFO  [user-service] request_id=req-0193 method=PUT path=/api/payments status=200 latency_ms=158
+2025-10-01T08:03:14Z INFO  [search-service] request_id=req-0194 method=GET path=/api/reviews status=200 latency_ms=57
+2025-10-01T08:03:15Z INFO  [search-service] request_id=req-0195 method=POST path=/api/products status=200 latency_ms=53
+2025-10-01T08:03:16Z INFO  [search-service] request_id=req-0196 method=GET path=/api/payments status=200 latency_ms=144
+2025-10-01T08:03:17Z INFO  [payment-service] request_id=req-0197 method=PUT path=/health status=200 latency_ms=21
+2025-10-01T08:03:18Z INFO  [search-service] request_id=req-0198 method=POST path=/api/payments status=200 latency_ms=200
+2025-10-01T08:03:19Z INFO  [user-service] request_id=req-0199 method=GET path=/api/reviews status=200 latency_ms=11
+2025-10-01T11:00:20Z ERROR [api-gateway] request_id=req-0200 method=GET path=/health status=503 latency_ms=3393 upstream_timeout
+2025-10-01T11:00:20Z ERROR [order-service] order_id=ord-200 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:20Z ERROR [payment-service] charge_failed order=ord-200 reason=service_unavailable
+2025-10-01T11:00:21Z ERROR [api-gateway] request_id=req-0201 method=GET path=/health status=503 latency_ms=3245 upstream_timeout
+2025-10-01T11:00:21Z ERROR [order-service] order_id=ord-201 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:21Z ERROR [payment-service] charge_failed order=ord-201 reason=service_unavailable
+2025-10-01T11:00:22Z ERROR [api-gateway] request_id=req-0202 method=GET path=/health status=503 latency_ms=3340 upstream_timeout
+2025-10-01T11:00:22Z ERROR [order-service] order_id=ord-202 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:22Z ERROR [payment-service] charge_failed order=ord-202 reason=service_unavailable
+2025-10-01T11:00:23Z ERROR [api-gateway] request_id=req-0203 method=GET path=/health status=503 latency_ms=3345 upstream_timeout
+2025-10-01T11:00:23Z ERROR [order-service] order_id=ord-203 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:23Z ERROR [payment-service] charge_failed order=ord-203 reason=service_unavailable
+2025-10-01T11:00:24Z ERROR [api-gateway] request_id=req-0204 method=GET path=/health status=503 latency_ms=3325 upstream_timeout
+2025-10-01T11:00:24Z ERROR [order-service] order_id=ord-204 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:24Z ERROR [payment-service] charge_failed order=ord-204 reason=service_unavailable
+2025-10-01T11:00:25Z ERROR [api-gateway] request_id=req-0205 method=GET path=/health status=503 latency_ms=3274 upstream_timeout
+2025-10-01T11:00:25Z ERROR [order-service] order_id=ord-205 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:25Z ERROR [payment-service] charge_failed order=ord-205 reason=service_unavailable
+2025-10-01T11:00:26Z ERROR [api-gateway] request_id=req-0206 method=GET path=/health status=503 latency_ms=3194 upstream_timeout
+2025-10-01T11:00:26Z ERROR [order-service] order_id=ord-206 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:26Z ERROR [payment-service] charge_failed order=ord-206 reason=service_unavailable
+2025-10-01T11:00:27Z ERROR [api-gateway] request_id=req-0207 method=GET path=/health status=503 latency_ms=3126 upstream_timeout
+2025-10-01T11:00:27Z ERROR [order-service] order_id=ord-207 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:27Z ERROR [payment-service] charge_failed order=ord-207 reason=service_unavailable
+2025-10-01T11:00:28Z ERROR [api-gateway] request_id=req-0208 method=GET path=/health status=503 latency_ms=3229 upstream_timeout
+2025-10-01T11:00:28Z ERROR [order-service] order_id=ord-208 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:28Z ERROR [payment-service] charge_failed order=ord-208 reason=service_unavailable
+2025-10-01T11:00:29Z ERROR [api-gateway] request_id=req-0209 method=GET path=/health status=503 latency_ms=3344 upstream_timeout
+2025-10-01T11:00:29Z ERROR [order-service] order_id=ord-209 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:29Z ERROR [payment-service] charge_failed order=ord-209 reason=service_unavailable
+2025-10-01T11:00:30Z ERROR [api-gateway] request_id=req-0210 method=GET path=/health status=503 latency_ms=3158 upstream_timeout
+2025-10-01T11:00:30Z ERROR [order-service] order_id=ord-210 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:30Z ERROR [payment-service] charge_failed order=ord-210 reason=service_unavailable
+2025-10-01T11:00:31Z ERROR [api-gateway] request_id=req-0211 method=GET path=/health status=503 latency_ms=3133 upstream_timeout
+2025-10-01T11:00:31Z ERROR [order-service] order_id=ord-211 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:31Z ERROR [payment-service] charge_failed order=ord-211 reason=service_unavailable
+2025-10-01T11:00:32Z ERROR [api-gateway] request_id=req-0212 method=GET path=/health status=503 latency_ms=3305 upstream_timeout
+2025-10-01T11:00:32Z ERROR [order-service] order_id=ord-212 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:32Z ERROR [payment-service] charge_failed order=ord-212 reason=service_unavailable
+2025-10-01T11:00:33Z ERROR [api-gateway] request_id=req-0213 method=GET path=/health status=503 latency_ms=3351 upstream_timeout
+2025-10-01T11:00:33Z ERROR [order-service] order_id=ord-213 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:33Z ERROR [payment-service] charge_failed order=ord-213 reason=service_unavailable
+2025-10-01T11:00:34Z ERROR [api-gateway] request_id=req-0214 method=GET path=/health status=503 latency_ms=3137 upstream_timeout
+2025-10-01T11:00:34Z ERROR [order-service] order_id=ord-214 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:34Z ERROR [payment-service] charge_failed order=ord-214 reason=service_unavailable
+2025-10-01T11:00:35Z ERROR [api-gateway] request_id=req-0215 method=GET path=/health status=503 latency_ms=3395 upstream_timeout
+2025-10-01T11:00:35Z ERROR [order-service] order_id=ord-215 FAILED database_connection_pool_exhausted connection_timeout=30000ms
+2025-10-01T11:00:35Z ERROR [payment-service] charge_failed order=ord-215 reason=service_unavailable
+2025-10-01T11:00:36Z INFO  [api-gateway] request_id=req-0216 method=POST path=/api/orders status=200 latency_ms=152
+2025-10-01T11:00:37Z INFO  [search-service] request_id=req-0217 method=GET path=/api/orders status=200 latency_ms=38
+2025-10-01T11:00:38Z INFO  [notification-service] request_id=req-0218 method=POST path=/api/reviews status=200 latency_ms=141
+2025-10-01T11:00:39Z INFO  [notification-service] request_id=req-0219 method=DELETE path=/api/cart status=200 latency_ms=84
+2025-10-01T11:00:40Z INFO  [notification-service] request_id=req-0220 method=PUT path=/api/users/status status=200 latency_ms=166
+2025-10-01T11:00:41Z INFO  [api-gateway] request_id=req-0221 method=GET path=/api/reviews status=200 latency_ms=61
+2025-10-01T11:00:42Z INFO  [inventory-service] request_id=req-0222 method=PUT path=/api/payments status=200 latency_ms=28
+2025-10-01T11:00:43Z INFO  [payment-service] request_id=req-0223 method=POST path=/api/orders status=200 latency_ms=149
+2025-10-01T11:00:44Z INFO  [order-service] request_id=req-0224 method=POST path=/health status=200 latency_ms=112
+2025-10-01T11:00:45Z INFO  [user-service] request_id=req-0225 method=DELETE path=/api/products status=200 latency_ms=16
+2025-10-01T11:00:46Z INFO  [inventory-service] request_id=req-0226 method=PUT path=/api/payments status=200 latency_ms=80
+2025-10-01T11:00:47Z INFO  [user-service] request_id=req-0227 method=GET path=/api/payments status=200 latency_ms=67
+2025-10-01T11:00:48Z INFO  [search-service] request_id=req-0228 method=POST path=/api/cart status=200 latency_ms=37
+2025-10-01T11:00:49Z INFO  [inventory-service] request_id=req-0229 method=POST path=/api/products status=200 latency_ms=44
+2025-10-01T11:00:50Z INFO  [order-service] request_id=req-0230 method=GET path=/api/orders status=200 latency_ms=86
+2025-10-01T11:00:51Z INFO  [search-service] request_id=req-0231 method=DELETE path=/health status=200 latency_ms=127
+2025-10-01T11:00:52Z INFO  [search-service] request_id=req-0232 method=DELETE path=/api/products status=200 latency_ms=136
+2025-10-01T11:00:53Z INFO  [user-service] request_id=req-0233 method=DELETE path=/health status=200 latency_ms=161
+2025-10-01T11:00:54Z INFO  [api-gateway] request_id=req-0234 method=DELETE path=/api/payments status=200 latency_ms=90
+2025-10-01T11:00:55Z INFO  [search-service] request_id=req-0235 method=GET path=/health status=200 latency_ms=66
+2025-10-01T11:00:56Z INFO  [api-gateway] request_id=req-0236 method=PUT path=/api/users/status status=200 latency_ms=18
+2025-10-01T11:00:57Z INFO  [payment-service] request_id=req-0237 method=DELETE path=/api/users/status status=200 latency_ms=174
+2025-10-01T11:00:58Z INFO  [user-service] request_id=req-0238 method=PUT path=/api/orders status=200 latency_ms=157
+2025-10-01T11:00:59Z INFO  [notification-service] request_id=req-0239 method=DELETE path=/health status=200 latency_ms=128
+2025-10-01T11:01:00Z INFO  [auth-service] request_id=req-0240 method=DELETE path=/api/products status=200 latency_ms=90
+2025-10-01T11:01:01Z INFO  [order-service] request_id=req-0241 method=POST path=/api/products status=200 latency_ms=113
+2025-10-01T11:01:02Z INFO  [user-service] request_id=req-0242 method=PUT path=/api/payments status=200 latency_ms=110
+2025-10-01T11:01:03Z INFO  [api-gateway] request_id=req-0243 method=DELETE path=/health status=200 latency_ms=88
+2025-10-01T11:01:04Z INFO  [search-service] request_id=req-0244 method=PUT path=/health status=200 latency_ms=111
+2025-10-01T11:01:05Z INFO  [api-gateway] request_id=req-0245 method=DELETE path=/api/cart status=200 latency_ms=21
+2025-10-01T11:01:06Z INFO  [inventory-service] request_id=req-0246 method=PUT path=/api/users/status status=200 latency_ms=135
+2025-10-01T11:01:07Z INFO  [user-service] request_id=req-0247 method=GET path=/api/orders status=200 latency_ms=76
+2025-10-01T11:01:08Z INFO  [payment-service] request_id=req-0248 method=PUT path=/api/cart status=200 latency_ms=186
+2025-10-01T11:01:09Z INFO  [user-service] request_id=req-0249 method=GET path=/health status=200 latency_ms=169
+2025-10-01T11:01:10Z INFO  [inventory-service] request_id=req-0250 method=POST path=/api/products status=200 latency_ms=149
+2025-10-01T11:01:11Z INFO  [api-gateway] request_id=req-0251 method=DELETE path=/health status=200 latency_ms=65
+2025-10-01T11:01:12Z INFO  [order-service] request_id=req-0252 method=DELETE path=/health status=200 latency_ms=173
+2025-10-01T11:01:13Z INFO  [payment-service] request_id=req-0253 method=DELETE path=/api/payments status=200 latency_ms=82
+2025-10-01T11:01:14Z INFO  [search-service] request_id=req-0254 method=DELETE path=/api/reviews status=200 latency_ms=131
+2025-10-01T11:01:15Z INFO  [user-service] request_id=req-0255 method=POST path=/api/cart status=200 latency_ms=149
+2025-10-01T11:01:16Z INFO  [payment-service] request_id=req-0256 method=DELETE path=/api/orders status=200 latency_ms=161
+2025-10-01T11:01:17Z INFO  [payment-service] request_id=req-0257 method=GET path=/api/products status=200 latency_ms=114
+2025-10-01T11:01:18Z INFO  [auth-service] request_id=req-0258 method=PUT path=/api/reviews status=200 latency_ms=8
+2025-10-01T11:01:19Z INFO  [search-service] request_id=req-0259 method=PUT path=/api/reviews status=200 latency_ms=158
+2025-10-01T11:01:20Z INFO  [user-service] request_id=req-0260 method=POST path=/api/cart status=200 latency_ms=145
+2025-10-01T11:01:21Z INFO  [user-service] request_id=req-0261 method=PUT path=/api/products status=200 latency_ms=149
+2025-10-01T11:01:22Z INFO  [notification-service] request_id=req-0262 method=DELETE path=/api/products status=200 latency_ms=56
+2025-10-01T11:01:23Z INFO  [inventory-service] request_id=req-0263 method=DELETE path=/api/orders status=200 latency_ms=113
+2025-10-01T11:01:24Z INFO  [api-gateway] request_id=req-0264 method=PUT path=/api/payments status=200 latency_ms=129
+2025-10-01T11:01:25Z INFO  [notification-service] request_id=req-0265 method=DELETE path=/api/payments status=200 latency_ms=174
+2025-10-01T11:01:26Z INFO  [payment-service] request_id=req-0266 method=DELETE path=/health status=200 latency_ms=40
+2025-10-01T11:01:27Z INFO  [auth-service] request_id=req-0267 method=GET path=/api/reviews status=200 latency_ms=120
+2025-10-01T11:01:28Z INFO  [order-service] request_id=req-0268 method=DELETE path=/health status=200 latency_ms=192
+2025-10-01T11:01:29Z INFO  [payment-service] request_id=req-0269 method=DELETE path=/api/reviews status=200 latency_ms=175
+2025-10-01T11:01:30Z INFO  [payment-service] request_id=req-0270 method=GET path=/api/cart status=200 latency_ms=75
+2025-10-01T11:01:31Z INFO  [auth-service] request_id=req-0271 method=DELETE path=/api/payments status=200 latency_ms=28
+2025-10-01T11:01:32Z INFO  [auth-service] request_id=req-0272 method=DELETE path=/api/products status=200 latency_ms=168
+2025-10-01T11:01:33Z INFO  [user-service] request_id=req-0273 method=GET path=/api/users/status status=200 latency_ms=25
+2025-10-01T11:01:34Z INFO  [inventory-service] request_id=req-0274 method=PUT path=/api/orders status=200 latency_ms=199
+2025-10-01T11:01:35Z INFO  [order-service] request_id=req-0275 method=DELETE path=/health status=200 latency_ms=170
+2025-10-01T11:01:36Z INFO  [order-service] request_id=req-0276 method=DELETE path=/api/orders status=200 latency_ms=185
+2025-10-01T11:01:37Z INFO  [search-service] request_id=req-0277 method=GET path=/health status=200 latency_ms=91
+2025-10-01T11:01:38Z INFO  [api-gateway] request_id=req-0278 method=PUT path=/api/products status=200 latency_ms=103
+2025-10-01T11:01:39Z INFO  [notification-service] request_id=req-0279 method=POST path=/api/orders status=200 latency_ms=143
+2025-10-01T11:01:40Z INFO  [notification-service] request_id=req-0280 method=POST path=/api/orders status=200 latency_ms=52
+2025-10-01T11:01:41Z INFO  [order-service] request_id=req-0281 method=DELETE path=/api/users/status status=200 latency_ms=182
+2025-10-01T11:01:42Z INFO  [inventory-service] request_id=req-0282 method=DELETE path=/api/users/status status=200 latency_ms=44
+2025-10-01T11:01:43Z INFO  [inventory-service] request_id=req-0283 method=DELETE path=/api/payments status=200 latency_ms=73
+2025-10-01T11:01:44Z INFO  [user-service] request_id=req-0284 method=PUT path=/api/payments status=200 latency_ms=10
+2025-10-01T11:01:45Z INFO  [user-service] request_id=req-0285 method=PUT path=/api/payments status=200 latency_ms=147
+2025-10-01T11:01:46Z INFO  [payment-service] request_id=req-0286 method=GET path=/api/cart status=200 latency_ms=96
+2025-10-01T11:01:47Z INFO  [search-service] request_id=req-0287 method=DELETE path=/api/payments status=200 latency_ms=72
+2025-10-01T11:01:48Z INFO  [user-service] request_id=req-0288 method=PUT path=/api/orders status=200 latency_ms=106
+2025-10-01T11:01:49Z INFO  [user-service] request_id=req-0289 method=GET path=/api/orders status=200 latency_ms=105
+2025-10-01T11:01:50Z INFO  [auth-service] request_id=req-0290 method=PUT path=/api/payments status=200 latency_ms=83
+2025-10-01T11:01:51Z INFO  [api-gateway] request_id=req-0291 method=DELETE path=/api/products status=200 latency_ms=10
+2025-10-01T11:01:52Z INFO  [api-gateway] request_id=req-0292 method=DELETE path=/api/reviews status=200 latency_ms=81
+2025-10-01T11:01:53Z INFO  [inventory-service] request_id=req-0293 method=PUT path=/api/orders status=200 latency_ms=170
+2025-10-01T11:01:54Z INFO  [inventory-service] request_id=req-0294 method=PUT path=/api/payments status=200 latency_ms=192
+2025-10-01T11:01:55Z INFO  [payment-service] request_id=req-0295 method=GET path=/api/payments status=200 latency_ms=173
+2025-10-01T11:01:56Z INFO  [api-gateway] request_id=req-0296 method=PUT path=/api/reviews status=200 latency_ms=120
+2025-10-01T11:01:57Z INFO  [api-gateway] request_id=req-0297 method=PUT path=/api/payments status=200 latency_ms=41
+2025-10-01T11:01:58Z INFO  [order-service] request_id=req-0298 method=PUT path=/api/products status=200 latency_ms=199
+2025-10-01T11:01:59Z INFO  [notification-service] request_id=req-0299 method=POST path=/api/orders status=200 latency_ms=41

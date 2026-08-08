@@ -1,0 +1,55 @@
+[
+  {
+    "name": "gen_ai.chat",
+    "trace_id": "9f906a5581de648c002262553140eccd",
+    "span_id": "9bcbc59223f7ccaf",
+    "start_time_s": 1786206264.042012,
+    "end_time_s": 1786206264.0539477,
+    "duration_ms": 11.9356,
+    "attributes": {
+      "gen_ai.system": "tool_call",
+      "gen_ai.request.model": "meta-llama/llama-3.1-8b-instruct",
+      "tool.input": "{\"start\": \"2025-10-01T11:20:00\", \"end\": \"2025-10-01T11:35:00\"}",
+      "tool.output": "{\"incident\": {\"mean_cpu_pct\": 83.39, \"mean_error_rate\": 0.1098, \"mean_latency_ms\": 3431.73, \"max_cpu_pct\": 91.56, \"max_error_rate\": 0.1495, \"max_latency_ms\": 3661.82, \"n_points\": 16}, \"baseline\": {\"mean_cpu_pct\": 35.51, \"mean_error_rate\": 0.0023, \"mean_latency_ms\": 149.57, \"max_cpu_pct\": 43.62, \"max_error_rate\": 0.0148, \"max_latency_ms\": 195.63, \"n_points\": 30}, \"delta_pct\": {\"mean_cpu_pct\": 134.8, \"mean_error_rate\": 4673.9, \"mean_latency_ms\": 2194.4}}",
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0,
+      "gen_ai.latency_ms": 11.869192123413086,
+      "tool.name": "query_metrics"
+    }
+  },
+  {
+    "name": "gen_ai.chat",
+    "trace_id": "836a40d1eb843422fbba3bf842791d62",
+    "span_id": "17ee93748152426b",
+    "start_time_s": 1786206264.0547283,
+    "end_time_s": 1786206264.0564659,
+    "duration_ms": 1.7378,
+    "attributes": {
+      "gen_ai.system": "tool_call",
+      "gen_ai.request.model": "meta-llama/llama-3.1-8b-instruct",
+      "tool.input": "{\"log_path\": \"data/logs_sample.txt\", \"keyword_filter\": \"ERROR\"}",
+      "tool.output_lines": 48,
+      "gen_ai.usage.input_tokens": 0,
+      "gen_ai.usage.output_tokens": 0,
+      "gen_ai.latency_ms": 1.6326904296875,
+      "tool.name": "query_logs"
+    }
+  },
+  {
+    "name": "gen_ai.chat",
+    "trace_id": "dffb8ecdb2472203b28844a671be7d86",
+    "span_id": "3fdb223fa41ec38d",
+    "start_time_s": 1786206299.370003,
+    "end_time_s": 1786206299.3700666,
+    "duration_ms": 0.0638,
+    "attributes": {
+      "gen_ai.system": "gen_ai.chat",
+      "gen_ai.request.model": "meta-llama/llama-3.1-8b-instruct",
+      "rca.alert.severity": "critical",
+      "rca.alert.duration_min": 15.0,
+      "gen_ai.usage.input_tokens": 1614,
+      "gen_ai.usage.output_tokens": 526,
+      "gen_ai.latency_ms": 0.0286102294921875
+    }
+  }
+]
